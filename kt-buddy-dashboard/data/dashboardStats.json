@@ -1,0 +1,12 @@
+{
+  "totalEmployees": 5,
+  "activeProjects": 3,
+  "completedKTs": 12,
+  "avgKTTime": "2.5 weeks",
+  "teamOverview": {
+    "totalMembers": 5,
+    "managersCount": 1,
+    "engineersCount": 4,
+    "activeKTs": 3
+  }
+}

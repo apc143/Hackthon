@@ -1,0 +1,139 @@
+[
+  {
+    "id": "1",
+    "employeeId": "EMP001",
+    "firstName": "Abhishek",
+    "lastName": "Chaudhari",
+    "email": "abhishek.chaudhari@company.com",
+    "department": "Engineering",
+    "role": "Data Engineer",
+    "level": "Senior",
+    "isManager": false,
+    "managerId": "2",
+    "technologies": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Kafka",
+      "AWS",
+      "Docker",
+      "Airflow"
+    ],
+    "experience": "5 years",
+    "specialization": "Big Data Processing & ETL Pipelines",
+    "certifications": [
+      "AWS Certified Data Engineer",
+      "Databricks Certified"
+    ],
+    "bio": "Experienced Data Engineer specializing in building scalable data pipelines and analytics solutions."
+  },
+  {
+    "id": "2",
+    "employeeId": "EMP002",
+    "firstName": "Rupesh",
+    "lastName": "Shah",
+    "email": "rupesh.shah@company.com",
+    "department": "Engineering",
+    "role": "Manager",
+    "level": "Senior Manager",
+    "isManager": true,
+    "managerId": null,
+    "technologies": [
+      "Team Leadership",
+      "Project Management",
+      "Agile",
+      "DevOps",
+      "Architecture"
+    ],
+    "experience": "8 years",
+    "specialization": "Engineering Management & Technical Strategy",
+    "certifications": [
+      "PMP",
+      "Scrum Master",
+      "AWS Solutions Architect"
+    ],
+    "bio": "Engineering Manager with expertise in leading cross-functional teams and delivering complex technical projects."
+  },
+  {
+    "id": "3",
+    "employeeId": "EMP003",
+    "firstName": "Pramod",
+    "lastName": "Yadav",
+    "email": "pramod.yadav@company.com",
+    "department": "Engineering",
+    "role": "Frontend Engineer",
+    "level": "Mid-level",
+    "isManager": false,
+    "managerId": "2",
+    "technologies": [
+      "React",
+      "TypeScript",
+      "JavaScript",
+      "CSS",
+      "HTML",
+      "Redux",
+      "Next.js"
+    ],
+    "experience": "4 years",
+    "specialization": "Modern Frontend Development & User Experience",
+    "certifications": [
+      "React Developer Certification",
+      "Google UX Design"
+    ],
+    "bio": "Frontend Engineer passionate about creating intuitive user interfaces and modern web applications."
+  },
+  {
+    "id": "4",
+    "employeeId": "EMP004",
+    "firstName": "Lahu",
+    "lastName": "Mane",
+    "email": "lahu.mane@company.com",
+    "department": "Engineering",
+    "role": "Full Stack Engineer",
+    "level": "Senior",
+    "isManager": false,
+    "managerId": "2",
+    "technologies": [
+      "Node.js",
+      "React",
+      "MongoDB",
+      "Express",
+      "AWS",
+      "Docker",
+      "Kubernetes"
+    ],
+    "experience": "6 years",
+    "specialization": "Full Stack Development & Cloud Architecture",
+    "certifications": [
+      "AWS Developer Associate",
+      "MongoDB Professional"
+    ],
+    "bio": "Full Stack Engineer with expertise in building end-to-end web applications and cloud solutions."
+  },
+  {
+    "id": "5",
+    "employeeId": "EMP005",
+    "firstName": "Swapnil",
+    "lastName": "Salunkhe",
+    "email": "swapnil.salunkhe@company.com",
+    "department": "Engineering",
+    "role": "Software Engineer",
+    "level": "Mid-level",
+    "isManager": false,
+    "managerId": "2",
+    "technologies": [
+      "Java",
+      "Spring Boot",
+      "MySQL",
+      "Git",
+      "Jenkins",
+      "REST APIs"
+    ],
+    "experience": "3 years",
+    "specialization": "Backend Development & API Design",
+    "certifications": [
+      "Oracle Java SE Certification"
+    ],
+    "bio": "Software Engineer focused on backend development and building robust, scalable APIs."
+  }
+]
