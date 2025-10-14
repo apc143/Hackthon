@@ -5,7 +5,7 @@ const path = require('path');
 class OllamaService {
   constructor() {
     this.client = new OpenAI({
-      apiKey: process.env.OPENAI_API_KEY || 'AIzaSyBVYUEWk_vs11laNUyILNn28V1x4MtAhKw',
+      apiKey: process.env.OPENAI_API_KEY || 'OPENAI_API_KEY',
       baseURL: process.env.OPENAI_BASE_URL || 'https://generativelanguage.googleapis.com/v1beta/openai/'
     });
     this.model = process.env.OPENAI_MODEL || 'gemini-2.0-flash-exp';
