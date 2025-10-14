@@ -1,0 +1,967 @@
+[
+  {
+    "_id": "68ea825f062ce93e8da9ee1a",
+    "trend_id": "trend_1",
+    "title": "Technology Adoption in Decreasing Pattern",
+    "category": "Technology Adoption",
+    "description": "Current market shows decreasing trends in technology adoption with high impact on the industry.",
+    "impact_score": 7.764728300332501,
+    "trend_direction": "Decreasing",
+    "impact_level": "High",
+    "affected_industries": [
+      "Technology",
+      "Finance",
+      "Manufacturing",
+      "Healthcare"
+    ],
+    "time_horizon": "Medium-term",
+    "confidence_level": 80,
+    "year": 2024,
+    "quarter": 4,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee1b",
+    "trend_id": "trend_2",
+    "title": "Technology Adoption in Decreasing Pattern",
+    "category": "Technology Adoption",
+    "description": "Current market shows decreasing trends in technology adoption with very high impact on the industry.",
+    "impact_score": 5.008437085764774,
+    "trend_direction": "Decreasing",
+    "impact_level": "Very High",
+    "affected_industries": [
+      "Education",
+      "Finance",
+      "Manufacturing"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 72,
+    "year": 2024,
+    "quarter": 3,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee1c",
+    "trend_id": "trend_3",
+    "title": "Technology Adoption in Stable Pattern",
+    "category": "Technology Adoption",
+    "description": "Current market shows stable trends in technology adoption with very high impact on the industry.",
+    "impact_score": 6.544013970273593,
+    "trend_direction": "Stable",
+    "impact_level": "Very High",
+    "affected_industries": [
+      "Education",
+      "Healthcare",
+      "Manufacturing"
+    ],
+    "time_horizon": "Medium-term",
+    "confidence_level": 98,
+    "year": 2024,
+    "quarter": 4,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee1d",
+    "trend_id": "trend_4",
+    "title": "Technology Adoption in Stable Pattern",
+    "category": "Technology Adoption",
+    "description": "Current market shows stable trends in technology adoption with low impact on the industry.",
+    "impact_score": 9.028945404632509,
+    "trend_direction": "Stable",
+    "impact_level": "Low",
+    "affected_industries": [
+      "Manufacturing",
+      "Healthcare"
+    ],
+    "time_horizon": "Medium-term",
+    "confidence_level": 74,
+    "year": 2024,
+    "quarter": 4,
+    "source": "Market Analysis"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee1e",
+    "trend_id": "trend_5",
+    "title": "Remote Work in Fluctuating Pattern",
+    "category": "Remote Work",
+    "description": "Current market shows fluctuating trends in remote work with medium impact on the industry.",
+    "impact_score": 6.810597688958198,
+    "trend_direction": "Fluctuating",
+    "impact_level": "Medium",
+    "affected_industries": [
+      "Healthcare",
+      "Education",
+      "Finance",
+      "Retail"
+    ],
+    "time_horizon": "Long-term",
+    "confidence_level": 67,
+    "year": 2024,
+    "quarter": 2,
+    "source": "Market Analysis"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee1f",
+    "trend_id": "trend_6",
+    "title": "Remote Work in Increasing Pattern",
+    "category": "Remote Work",
+    "description": "Current market shows increasing trends in remote work with very high impact on the industry.",
+    "impact_score": 6.596862060674295,
+    "trend_direction": "Increasing",
+    "impact_level": "Very High",
+    "affected_industries": [
+      "Technology",
+      "Healthcare",
+      "Education"
+    ],
+    "time_horizon": "Long-term",
+    "confidence_level": 80,
+    "year": 2024,
+    "quarter": 4,
+    "source": "Expert Opinion"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee20",
+    "trend_id": "trend_7",
+    "title": "Remote Work in Stable Pattern",
+    "category": "Remote Work",
+    "description": "Current market shows stable trends in remote work with low impact on the industry.",
+    "impact_score": 5.811435375661632,
+    "trend_direction": "Stable",
+    "impact_level": "Low",
+    "affected_industries": [
+      "Education",
+      "Technology"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 98,
+    "year": 2024,
+    "quarter": 2,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee21",
+    "trend_id": "trend_8",
+    "title": "Remote Work in Stable Pattern",
+    "category": "Remote Work",
+    "description": "Current market shows stable trends in remote work with critical impact on the industry.",
+    "impact_score": 8.494165663367173,
+    "trend_direction": "Stable",
+    "impact_level": "Critical",
+    "affected_industries": [
+      "Manufacturing",
+      "Retail",
+      "Education",
+      "Healthcare"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 79,
+    "year": 2024,
+    "quarter": 3,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee22",
+    "trend_id": "trend_9",
+    "title": "AI Integration in Rapidly Increasing Pattern",
+    "category": "AI Integration",
+    "description": "Current market shows rapidly increasing trends in ai integration with high impact on the industry.",
+    "impact_score": 6.384042809416011,
+    "trend_direction": "Rapidly Increasing",
+    "impact_level": "High",
+    "affected_industries": [
+      "Retail",
+      "Healthcare",
+      "Education"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 60,
+    "year": 2024,
+    "quarter": 2,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee23",
+    "trend_id": "trend_10",
+    "title": "AI Integration in Fluctuating Pattern",
+    "category": "AI Integration",
+    "description": "Current market shows fluctuating trends in ai integration with low impact on the industry.",
+    "impact_score": 7.593496065626983,
+    "trend_direction": "Fluctuating",
+    "impact_level": "Low",
+    "affected_industries": [
+      "Technology",
+      "Finance"
+    ],
+    "time_horizon": "Long-term",
+    "confidence_level": 94,
+    "year": 2024,
+    "quarter": 3,
+    "source": "Market Analysis"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee24",
+    "trend_id": "trend_11",
+    "title": "AI Integration in Rapidly Increasing Pattern",
+    "category": "AI Integration",
+    "description": "Current market shows rapidly increasing trends in ai integration with high impact on the industry.",
+    "impact_score": 7.04131915022189,
+    "trend_direction": "Rapidly Increasing",
+    "impact_level": "High",
+    "affected_industries": [
+      "Technology",
+      "Finance",
+      "Healthcare",
+      "Education"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 62,
+    "year": 2024,
+    "quarter": 1,
+    "source": "Expert Opinion"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee25",
+    "trend_id": "trend_12",
+    "title": "AI Integration in Increasing Pattern",
+    "category": "AI Integration",
+    "description": "Current market shows increasing trends in ai integration with very high impact on the industry.",
+    "impact_score": 7.0159994072358,
+    "trend_direction": "Increasing",
+    "impact_level": "Very High",
+    "affected_industries": [
+      "Finance",
+      "Healthcare",
+      "Manufacturing"
+    ],
+    "time_horizon": "Long-term",
+    "confidence_level": 62,
+    "year": 2024,
+    "quarter": 1,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee26",
+    "trend_id": "trend_13",
+    "title": "Cloud Migration in Increasing Pattern",
+    "category": "Cloud Migration",
+    "description": "Current market shows increasing trends in cloud migration with medium impact on the industry.",
+    "impact_score": 5.56871373586077,
+    "trend_direction": "Increasing",
+    "impact_level": "Medium",
+    "affected_industries": [
+      "Manufacturing",
+      "Technology"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 95,
+    "year": 2024,
+    "quarter": 1,
+    "source": "Industry Report"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee27",
+    "trend_id": "trend_14",
+    "title": "Cloud Migration in Stable Pattern",
+    "category": "Cloud Migration",
+    "description": "Current market shows stable trends in cloud migration with medium impact on the industry.",
+    "impact_score": 7.555131123613861,
+    "trend_direction": "Stable",
+    "impact_level": "Medium",
+    "affected_industries": [
+      "Education",
+      "Manufacturing",
+      "Finance"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 88,
+    "year": 2024,
+    "quarter": 1,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee28",
+    "trend_id": "trend_15",
+    "title": "Cloud Migration in Increasing Pattern",
+    "category": "Cloud Migration",
+    "description": "Current market shows increasing trends in cloud migration with low impact on the industry.",
+    "impact_score": 6.736952878727069,
+    "trend_direction": "Increasing",
+    "impact_level": "Low",
+    "affected_industries": [
+      "Education",
+      "Healthcare",
+      "Finance"
+    ],
+    "time_horizon": "Long-term",
+    "confidence_level": 67,
+    "year": 2024,
+    "quarter": 3,
+    "source": "Industry Report"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee29",
+    "trend_id": "trend_16",
+    "title": "Cloud Migration in Stable Pattern",
+    "category": "Cloud Migration",
+    "description": "Current market shows stable trends in cloud migration with high impact on the industry.",
+    "impact_score": 5.989809160065977,
+    "trend_direction": "Stable",
+    "impact_level": "High",
+    "affected_industries": [
+      "Education",
+      "Healthcare"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 74,
+    "year": 2024,
+    "quarter": 2,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee2a",
+    "trend_id": "trend_17",
+    "title": "Security Enhancement in Stable Pattern",
+    "category": "Security Enhancement",
+    "description": "Current market shows stable trends in security enhancement with critical impact on the industry.",
+    "impact_score": 9.558406051294064,
+    "trend_direction": "Stable",
+    "impact_level": "Critical",
+    "affected_industries": [
+      "Retail",
+      "Education",
+      "Manufacturing",
+      "Healthcare"
+    ],
+    "time_horizon": "Medium-term",
+    "confidence_level": 99,
+    "year": 2024,
+    "quarter": 2,
+    "source": "Industry Report"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee2b",
+    "trend_id": "trend_18",
+    "title": "Security Enhancement in Decreasing Pattern",
+    "category": "Security Enhancement",
+    "description": "Current market shows decreasing trends in security enhancement with critical impact on the industry.",
+    "impact_score": 7.379128580340954,
+    "trend_direction": "Decreasing",
+    "impact_level": "Critical",
+    "affected_industries": [
+      "Technology",
+      "Manufacturing"
+    ],
+    "time_horizon": "Medium-term",
+    "confidence_level": 62,
+    "year": 2024,
+    "quarter": 1,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee2c",
+    "trend_id": "trend_19",
+    "title": "Security Enhancement in Decreasing Pattern",
+    "category": "Security Enhancement",
+    "description": "Current market shows decreasing trends in security enhancement with low impact on the industry.",
+    "impact_score": 9.589684176695815,
+    "trend_direction": "Decreasing",
+    "impact_level": "Low",
+    "affected_industries": [
+      "Retail",
+      "Education"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 79,
+    "year": 2024,
+    "quarter": 4,
+    "source": "Industry Report"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee2d",
+    "trend_id": "trend_20",
+    "title": "Security Enhancement in Stable Pattern",
+    "category": "Security Enhancement",
+    "description": "Current market shows stable trends in security enhancement with low impact on the industry.",
+    "impact_score": 5.7892194066724345,
+    "trend_direction": "Stable",
+    "impact_level": "Low",
+    "affected_industries": [
+      "Retail",
+      "Technology"
+    ],
+    "time_horizon": "Medium-term",
+    "confidence_level": 71,
+    "year": 2024,
+    "quarter": 1,
+    "source": "Expert Opinion"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee2e",
+    "trend_id": "trend_21",
+    "title": "Skill Development in Rapidly Increasing Pattern",
+    "category": "Skill Development",
+    "description": "Current market shows rapidly increasing trends in skill development with low impact on the industry.",
+    "impact_score": 8.38070495497331,
+    "trend_direction": "Rapidly Increasing",
+    "impact_level": "Low",
+    "affected_industries": [
+      "Education",
+      "Technology",
+      "Retail",
+      "Finance"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 94,
+    "year": 2024,
+    "quarter": 1,
+    "source": "Market Analysis"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee2f",
+    "trend_id": "trend_22",
+    "title": "Skill Development in Decreasing Pattern",
+    "category": "Skill Development",
+    "description": "Current market shows decreasing trends in skill development with high impact on the industry.",
+    "impact_score": 9.08790703933989,
+    "trend_direction": "Decreasing",
+    "impact_level": "High",
+    "affected_industries": [
+      "Technology",
+      "Education",
+      "Healthcare"
+    ],
+    "time_horizon": "Medium-term",
+    "confidence_level": 88,
+    "year": 2024,
+    "quarter": 3,
+    "source": "Expert Opinion"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee30",
+    "trend_id": "trend_23",
+    "title": "Skill Development in Increasing Pattern",
+    "category": "Skill Development",
+    "description": "Current market shows increasing trends in skill development with very high impact on the industry.",
+    "impact_score": 6.894039480473941,
+    "trend_direction": "Increasing",
+    "impact_level": "Very High",
+    "affected_industries": [
+      "Education",
+      "Technology",
+      "Finance"
+    ],
+    "time_horizon": "Medium-term",
+    "confidence_level": 62,
+    "year": 2024,
+    "quarter": 1,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee31",
+    "trend_id": "trend_24",
+    "title": "Skill Development in Increasing Pattern",
+    "category": "Skill Development",
+    "description": "Current market shows increasing trends in skill development with very high impact on the industry.",
+    "impact_score": 5.977863597718799,
+    "trend_direction": "Increasing",
+    "impact_level": "Very High",
+    "affected_industries": [
+      "Manufacturing",
+      "Healthcare",
+      "Retail",
+      "Education"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 65,
+    "year": 2024,
+    "quarter": 3,
+    "source": "Industry Report"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee32",
+    "trend_id": "trend_25",
+    "title": "Industry Growth in Fluctuating Pattern",
+    "category": "Industry Growth",
+    "description": "Current market shows fluctuating trends in industry growth with very high impact on the industry.",
+    "impact_score": 8.220378697794596,
+    "trend_direction": "Fluctuating",
+    "impact_level": "Very High",
+    "affected_industries": [
+      "Finance",
+      "Education",
+      "Technology",
+      "Retail"
+    ],
+    "time_horizon": "Long-term",
+    "confidence_level": 80,
+    "year": 2024,
+    "quarter": 3,
+    "source": "Industry Report"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee33",
+    "trend_id": "trend_26",
+    "title": "Industry Growth in Increasing Pattern",
+    "category": "Industry Growth",
+    "description": "Current market shows increasing trends in industry growth with high impact on the industry.",
+    "impact_score": 6.694014092930827,
+    "trend_direction": "Increasing",
+    "impact_level": "High",
+    "affected_industries": [
+      "Finance",
+      "Education"
+    ],
+    "time_horizon": "Long-term",
+    "confidence_level": 86,
+    "year": 2024,
+    "quarter": 1,
+    "source": "Market Analysis"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee34",
+    "trend_id": "trend_27",
+    "title": "Industry Growth in Rapidly Increasing Pattern",
+    "category": "Industry Growth",
+    "description": "Current market shows rapidly increasing trends in industry growth with medium impact on the industry.",
+    "impact_score": 7.907935751240521,
+    "trend_direction": "Rapidly Increasing",
+    "impact_level": "Medium",
+    "affected_industries": [
+      "Healthcare",
+      "Education",
+      "Finance"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 88,
+    "year": 2024,
+    "quarter": 3,
+    "source": "Industry Report"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee35",
+    "trend_id": "trend_28",
+    "title": "Industry Growth in Increasing Pattern",
+    "category": "Industry Growth",
+    "description": "Current market shows increasing trends in industry growth with low impact on the industry.",
+    "impact_score": 8.11631778137021,
+    "trend_direction": "Increasing",
+    "impact_level": "Low",
+    "affected_industries": [
+      "Manufacturing",
+      "Retail"
+    ],
+    "time_horizon": "Medium-term",
+    "confidence_level": 74,
+    "year": 2024,
+    "quarter": 2,
+    "source": "Market Analysis"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee36",
+    "trend_id": "trend_29",
+    "title": "Salary Trends in Increasing Pattern",
+    "category": "Salary Trends",
+    "description": "Current market shows increasing trends in salary trends with medium impact on the industry.",
+    "impact_score": 6.628075409177981,
+    "trend_direction": "Increasing",
+    "impact_level": "Medium",
+    "affected_industries": [
+      "Healthcare",
+      "Manufacturing",
+      "Education",
+      "Finance"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 79,
+    "year": 2024,
+    "quarter": 1,
+    "source": "Expert Opinion"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee37",
+    "trend_id": "trend_30",
+    "title": "Salary Trends in Increasing Pattern",
+    "category": "Salary Trends",
+    "description": "Current market shows increasing trends in salary trends with high impact on the industry.",
+    "impact_score": 9.907176844228028,
+    "trend_direction": "Increasing",
+    "impact_level": "High",
+    "affected_industries": [
+      "Manufacturing",
+      "Education"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 68,
+    "year": 2024,
+    "quarter": 3,
+    "source": "Industry Report"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee38",
+    "trend_id": "trend_31",
+    "title": "Salary Trends in Increasing Pattern",
+    "category": "Salary Trends",
+    "description": "Current market shows increasing trends in salary trends with high impact on the industry.",
+    "impact_score": 8.913634827081491,
+    "trend_direction": "Increasing",
+    "impact_level": "High",
+    "affected_industries": [
+      "Manufacturing",
+      "Retail",
+      "Education",
+      "Healthcare"
+    ],
+    "time_horizon": "Medium-term",
+    "confidence_level": 96,
+    "year": 2024,
+    "quarter": 1,
+    "source": "Expert Opinion"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee39",
+    "trend_id": "trend_32",
+    "title": "Salary Trends in Increasing Pattern",
+    "category": "Salary Trends",
+    "description": "Current market shows increasing trends in salary trends with high impact on the industry.",
+    "impact_score": 5.069265097488782,
+    "trend_direction": "Increasing",
+    "impact_level": "High",
+    "affected_industries": [
+      "Education",
+      "Technology",
+      "Finance",
+      "Manufacturing"
+    ],
+    "time_horizon": "Long-term",
+    "confidence_level": 80,
+    "year": 2024,
+    "quarter": 4,
+    "source": "Market Analysis"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee3a",
+    "trend_id": "trend_33",
+    "title": "Diversity & Inclusion in Rapidly Increasing Pattern",
+    "category": "Diversity & Inclusion",
+    "description": "Current market shows rapidly increasing trends in diversity & inclusion with high impact on the industry.",
+    "impact_score": 8.99912447725491,
+    "trend_direction": "Rapidly Increasing",
+    "impact_level": "High",
+    "affected_industries": [
+      "Technology",
+      "Retail",
+      "Healthcare"
+    ],
+    "time_horizon": "Long-term",
+    "confidence_level": 68,
+    "year": 2024,
+    "quarter": 2,
+    "source": "Industry Report"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee3b",
+    "trend_id": "trend_34",
+    "title": "Diversity & Inclusion in Fluctuating Pattern",
+    "category": "Diversity & Inclusion",
+    "description": "Current market shows fluctuating trends in diversity & inclusion with critical impact on the industry.",
+    "impact_score": 5.598501602574121,
+    "trend_direction": "Fluctuating",
+    "impact_level": "Critical",
+    "affected_industries": [
+      "Retail",
+      "Healthcare",
+      "Finance",
+      "Education"
+    ],
+    "time_horizon": "Medium-term",
+    "confidence_level": 68,
+    "year": 2024,
+    "quarter": 2,
+    "source": "Expert Opinion"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee3c",
+    "trend_id": "trend_35",
+    "title": "Diversity & Inclusion in Stable Pattern",
+    "category": "Diversity & Inclusion",
+    "description": "Current market shows stable trends in diversity & inclusion with medium impact on the industry.",
+    "impact_score": 9.769310946706707,
+    "trend_direction": "Stable",
+    "impact_level": "Medium",
+    "affected_industries": [
+      "Technology",
+      "Finance",
+      "Healthcare",
+      "Education"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 93,
+    "year": 2024,
+    "quarter": 3,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee3d",
+    "trend_id": "trend_36",
+    "title": "Diversity & Inclusion in Increasing Pattern",
+    "category": "Diversity & Inclusion",
+    "description": "Current market shows increasing trends in diversity & inclusion with very high impact on the industry.",
+    "impact_score": 7.048697788570229,
+    "trend_direction": "Increasing",
+    "impact_level": "Very High",
+    "affected_industries": [
+      "Technology",
+      "Education",
+      "Healthcare",
+      "Retail"
+    ],
+    "time_horizon": "Medium-term",
+    "confidence_level": 70,
+    "year": 2024,
+    "quarter": 1,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee3e",
+    "trend_id": "trend_37",
+    "title": "Sustainability in Rapidly Increasing Pattern",
+    "category": "Sustainability",
+    "description": "Current market shows rapidly increasing trends in sustainability with medium impact on the industry.",
+    "impact_score": 5.300203242860783,
+    "trend_direction": "Rapidly Increasing",
+    "impact_level": "Medium",
+    "affected_industries": [
+      "Healthcare",
+      "Technology",
+      "Education",
+      "Finance"
+    ],
+    "time_horizon": "Long-term",
+    "confidence_level": 93,
+    "year": 2024,
+    "quarter": 2,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee3f",
+    "trend_id": "trend_38",
+    "title": "Sustainability in Increasing Pattern",
+    "category": "Sustainability",
+    "description": "Current market shows increasing trends in sustainability with very high impact on the industry.",
+    "impact_score": 7.659626126174218,
+    "trend_direction": "Increasing",
+    "impact_level": "Very High",
+    "affected_industries": [
+      "Technology",
+      "Finance",
+      "Manufacturing"
+    ],
+    "time_horizon": "Medium-term",
+    "confidence_level": 98,
+    "year": 2024,
+    "quarter": 1,
+    "source": "Market Analysis"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee40",
+    "trend_id": "trend_39",
+    "title": "Sustainability in Decreasing Pattern",
+    "category": "Sustainability",
+    "description": "Current market shows decreasing trends in sustainability with low impact on the industry.",
+    "impact_score": 7.667716339444692,
+    "trend_direction": "Decreasing",
+    "impact_level": "Low",
+    "affected_industries": [
+      "Technology",
+      "Finance",
+      "Retail",
+      "Healthcare"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 96,
+    "year": 2024,
+    "quarter": 4,
+    "source": "Market Analysis"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee41",
+    "trend_id": "trend_40",
+    "title": "Sustainability in Increasing Pattern",
+    "category": "Sustainability",
+    "description": "Current market shows increasing trends in sustainability with high impact on the industry.",
+    "impact_score": 6.886825702618654,
+    "trend_direction": "Increasing",
+    "impact_level": "High",
+    "affected_industries": [
+      "Technology",
+      "Finance"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 71,
+    "year": 2024,
+    "quarter": 4,
+    "source": "Industry Report"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee42",
+    "trend_id": "trend_41",
+    "title": "Automation in Stable Pattern",
+    "category": "Automation",
+    "description": "Current market shows stable trends in automation with critical impact on the industry.",
+    "impact_score": 5.240482937556813,
+    "trend_direction": "Stable",
+    "impact_level": "Critical",
+    "affected_industries": [
+      "Healthcare",
+      "Education"
+    ],
+    "time_horizon": "Long-term",
+    "confidence_level": 91,
+    "year": 2024,
+    "quarter": 2,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee43",
+    "trend_id": "trend_42",
+    "title": "Automation in Stable Pattern",
+    "category": "Automation",
+    "description": "Current market shows stable trends in automation with high impact on the industry.",
+    "impact_score": 8.81698975612071,
+    "trend_direction": "Stable",
+    "impact_level": "High",
+    "affected_industries": [
+      "Technology",
+      "Finance",
+      "Retail",
+      "Healthcare"
+    ],
+    "time_horizon": "Medium-term",
+    "confidence_level": 70,
+    "year": 2024,
+    "quarter": 4,
+    "source": "Expert Opinion"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee44",
+    "trend_id": "trend_43",
+    "title": "Automation in Increasing Pattern",
+    "category": "Automation",
+    "description": "Current market shows increasing trends in automation with very high impact on the industry.",
+    "impact_score": 7.207165239658049,
+    "trend_direction": "Increasing",
+    "impact_level": "Very High",
+    "affected_industries": [
+      "Technology",
+      "Manufacturing"
+    ],
+    "time_horizon": "Medium-term",
+    "confidence_level": 80,
+    "year": 2024,
+    "quarter": 2,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee45",
+    "trend_id": "trend_44",
+    "title": "Automation in Rapidly Increasing Pattern",
+    "category": "Automation",
+    "description": "Current market shows rapidly increasing trends in automation with medium impact on the industry.",
+    "impact_score": 9.74955173423021,
+    "trend_direction": "Rapidly Increasing",
+    "impact_level": "Medium",
+    "affected_industries": [
+      "Technology",
+      "Finance",
+      "Healthcare",
+      "Education"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 72,
+    "year": 2024,
+    "quarter": 2,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee46",
+    "trend_id": "trend_45",
+    "title": "Startup Ecosystem in Rapidly Increasing Pattern",
+    "category": "Startup Ecosystem",
+    "description": "Current market shows rapidly increasing trends in startup ecosystem with critical impact on the industry.",
+    "impact_score": 5.680460818136545,
+    "trend_direction": "Rapidly Increasing",
+    "impact_level": "Critical",
+    "affected_industries": [
+      "Technology",
+      "Finance",
+      "Healthcare"
+    ],
+    "time_horizon": "Short-term",
+    "confidence_level": 62,
+    "year": 2024,
+    "quarter": 2,
+    "source": "Market Analysis"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee47",
+    "trend_id": "trend_46",
+    "title": "Startup Ecosystem in Stable Pattern",
+    "category": "Startup Ecosystem",
+    "description": "Current market shows stable trends in startup ecosystem with low impact on the industry.",
+    "impact_score": 7.2526316777028645,
+    "trend_direction": "Stable",
+    "impact_level": "Low",
+    "affected_industries": [
+      "Technology",
+      "Finance",
+      "Healthcare",
+      "Education"
+    ],
+    "time_horizon": "Long-term",
+    "confidence_level": 62,
+    "year": 2024,
+    "quarter": 4,
+    "source": "Industry Report"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee48",
+    "trend_id": "trend_47",
+    "title": "Startup Ecosystem in Increasing Pattern",
+    "category": "Startup Ecosystem",
+    "description": "Current market shows increasing trends in startup ecosystem with medium impact on the industry.",
+    "impact_score": 5.94422058427681,
+    "trend_direction": "Increasing",
+    "impact_level": "Medium",
+    "affected_industries": [
+      "Education",
+      "Healthcare"
+    ],
+    "time_horizon": "Long-term",
+    "confidence_level": 97,
+    "year": 2024,
+    "quarter": 3,
+    "source": "Survey Data"
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ee49",
+    "trend_id": "trend_48",
+    "title": "Startup Ecosystem in Decreasing Pattern",
+    "category": "Startup Ecosystem",
+    "description": "Current market shows decreasing trends in startup ecosystem with very high impact on the industry.",
+    "impact_score": 8.200567932716162,
+    "trend_direction": "Decreasing",
+    "impact_level": "Very High",
+    "affected_industries": [
+      "Manufacturing",
+      "Technology",
+      "Healthcare",
+      "Education"
+    ],
+    "time_horizon": "Medium-term",
+    "confidence_level": 86,
+    "year": 2024,
+    "quarter": 3,
+    "source": "Expert Opinion"
+  }
+]

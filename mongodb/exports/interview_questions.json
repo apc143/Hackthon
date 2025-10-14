@@ -1,0 +1,692 @@
+[
+  {
+    "_id": "68ea825f062ce93e8da9f543",
+    "interview_id": "interview_1",
+    "question": "What is the difference between let, const, and var in JavaScript?",
+    "answer": "var is function-scoped and can be redeclared, let is block-scoped and can be reassigned, const is block-scoped and cannot be reassigned.",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "skill": "javascript",
+    "company_type": "Enterprise",
+    "role_level": "Junior",
+    "success_rate": 76,
+    "average_time_minutes": 8,
+    "tags": [
+      "frontend",
+      "programming",
+      "web-development"
+    ],
+    "tips": [
+      "Practice coding problems daily",
+      "Understand time/space complexity",
+      "Explain your thought process"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f544",
+    "interview_id": "interview_2",
+    "question": "What is the difference between let, const, and var in JavaScript?",
+    "answer": "var is function-scoped and can be redeclared, let is block-scoped and can be reassigned, const is block-scoped and cannot be reassigned.",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "skill": "javascript",
+    "company_type": "Startup",
+    "role_level": "Senior",
+    "success_rate": 75,
+    "average_time_minutes": 31,
+    "tags": [
+      "frontend",
+      "programming",
+      "web-development"
+    ],
+    "tips": [
+      "Practice coding problems daily",
+      "Understand time/space complexity",
+      "Explain your thought process"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f545",
+    "interview_id": "interview_3",
+    "question": "What is the difference between let, const, and var in JavaScript?",
+    "answer": "var is function-scoped and can be redeclared, let is block-scoped and can be reassigned, const is block-scoped and cannot be reassigned.",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "skill": "javascript",
+    "company_type": "FAANG",
+    "role_level": "Senior",
+    "success_rate": 98,
+    "average_time_minutes": 28,
+    "tags": [
+      "frontend",
+      "programming",
+      "web-development"
+    ],
+    "tips": [
+      "Practice coding problems daily",
+      "Understand time/space complexity",
+      "Explain your thought process"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f546",
+    "interview_id": "interview_4",
+    "question": "Explain the concept of closures in JavaScript.",
+    "answer": "A closure is a function that has access to variables in its outer (enclosing) scope even after the outer function has finished executing.",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "skill": "javascript",
+    "company_type": "FAANG",
+    "role_level": "Junior",
+    "success_rate": 75,
+    "average_time_minutes": 28,
+    "tags": [
+      "frontend",
+      "programming",
+      "web-development"
+    ],
+    "tips": [
+      "Practice coding problems daily",
+      "Understand time/space complexity",
+      "Explain your thought process"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f547",
+    "interview_id": "interview_5",
+    "question": "Explain the concept of closures in JavaScript.",
+    "answer": "A closure is a function that has access to variables in its outer (enclosing) scope even after the outer function has finished executing.",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "skill": "javascript",
+    "company_type": "FAANG",
+    "role_level": "Mid-Level",
+    "success_rate": 79,
+    "average_time_minutes": 18,
+    "tags": [
+      "frontend",
+      "programming",
+      "web-development"
+    ],
+    "tips": [
+      "Practice coding problems daily",
+      "Understand time/space complexity",
+      "Explain your thought process"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f548",
+    "interview_id": "interview_6",
+    "question": "Explain the concept of closures in JavaScript.",
+    "answer": "A closure is a function that has access to variables in its outer (enclosing) scope even after the outer function has finished executing.",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "skill": "javascript",
+    "company_type": "FAANG",
+    "role_level": "Mid-Level",
+    "success_rate": 94,
+    "average_time_minutes": 27,
+    "tags": [
+      "frontend",
+      "programming",
+      "web-development"
+    ],
+    "tips": [
+      "Practice coding problems daily",
+      "Understand time/space complexity",
+      "Explain your thought process"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f549",
+    "interview_id": "interview_7",
+    "question": "How would you implement a REST API in Node.js?",
+    "answer": "Use Express.js framework, define routes for HTTP methods (GET, POST, PUT, DELETE), implement middleware for authentication, validation, and error handling.",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "skill": "nodejs",
+    "company_type": "Startup",
+    "role_level": "Senior",
+    "success_rate": 69,
+    "average_time_minutes": 18,
+    "tags": [
+      "backend",
+      "server-side",
+      "api-development"
+    ],
+    "tips": [
+      "Practice coding problems daily",
+      "Understand time/space complexity",
+      "Explain your thought process"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f54a",
+    "interview_id": "interview_8",
+    "question": "How would you implement a REST API in Node.js?",
+    "answer": "Use Express.js framework, define routes for HTTP methods (GET, POST, PUT, DELETE), implement middleware for authentication, validation, and error handling.",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "skill": "nodejs",
+    "company_type": "FAANG",
+    "role_level": "Mid-Level",
+    "success_rate": 85,
+    "average_time_minutes": 6,
+    "tags": [
+      "backend",
+      "server-side",
+      "api-development"
+    ],
+    "tips": [
+      "Practice coding problems daily",
+      "Understand time/space complexity",
+      "Explain your thought process"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f54b",
+    "interview_id": "interview_9",
+    "question": "How would you implement a REST API in Node.js?",
+    "answer": "Use Express.js framework, define routes for HTTP methods (GET, POST, PUT, DELETE), implement middleware for authentication, validation, and error handling.",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "skill": "nodejs",
+    "company_type": "Startup",
+    "role_level": "Senior",
+    "success_rate": 62,
+    "average_time_minutes": 23,
+    "tags": [
+      "backend",
+      "server-side",
+      "api-development"
+    ],
+    "tips": [
+      "Practice coding problems daily",
+      "Understand time/space complexity",
+      "Explain your thought process"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f54c",
+    "interview_id": "interview_10",
+    "question": "What is the difference between SQL and NoSQL databases?",
+    "answer": "SQL databases are relational with fixed schema and ACID properties. NoSQL databases are non-relational, schema-flexible, and designed for scalability.",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "skill": "sql",
+    "company_type": "Enterprise",
+    "role_level": "Senior",
+    "success_rate": 91,
+    "average_time_minutes": 19,
+    "tags": [
+      "database",
+      "data-management",
+      "backend"
+    ],
+    "tips": [
+      "Practice coding problems daily",
+      "Understand time/space complexity",
+      "Explain your thought process"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f54d",
+    "interview_id": "interview_11",
+    "question": "What is the difference between SQL and NoSQL databases?",
+    "answer": "SQL databases are relational with fixed schema and ACID properties. NoSQL databases are non-relational, schema-flexible, and designed for scalability.",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "skill": "sql",
+    "company_type": "Enterprise",
+    "role_level": "Mid-Level",
+    "success_rate": 78,
+    "average_time_minutes": 6,
+    "tags": [
+      "database",
+      "data-management",
+      "backend"
+    ],
+    "tips": [
+      "Practice coding problems daily",
+      "Understand time/space complexity",
+      "Explain your thought process"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f54e",
+    "interview_id": "interview_12",
+    "question": "What is the difference between SQL and NoSQL databases?",
+    "answer": "SQL databases are relational with fixed schema and ACID properties. NoSQL databases are non-relational, schema-flexible, and designed for scalability.",
+    "category": "Technical",
+    "difficulty": "Easy",
+    "skill": "sql",
+    "company_type": "FAANG",
+    "role_level": "Mid-Level",
+    "success_rate": 64,
+    "average_time_minutes": 21,
+    "tags": [
+      "database",
+      "data-management",
+      "backend"
+    ],
+    "tips": [
+      "Practice coding problems daily",
+      "Understand time/space complexity",
+      "Explain your thought process"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f54f",
+    "interview_id": "interview_13",
+    "question": "Explain Docker containers and their benefits.",
+    "answer": "Docker containers package applications with their dependencies, ensuring consistency across environments. Benefits include portability, scalability, and resource efficiency.",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "skill": "docker",
+    "company_type": "FAANG",
+    "role_level": "Senior",
+    "success_rate": 74,
+    "average_time_minutes": 5,
+    "tags": [
+      "devops",
+      "containerization",
+      "deployment"
+    ],
+    "tips": [
+      "Practice coding problems daily",
+      "Understand time/space complexity",
+      "Explain your thought process"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f550",
+    "interview_id": "interview_14",
+    "question": "Explain Docker containers and their benefits.",
+    "answer": "Docker containers package applications with their dependencies, ensuring consistency across environments. Benefits include portability, scalability, and resource efficiency.",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "skill": "docker",
+    "company_type": "Enterprise",
+    "role_level": "Junior",
+    "success_rate": 66,
+    "average_time_minutes": 9,
+    "tags": [
+      "devops",
+      "containerization",
+      "deployment"
+    ],
+    "tips": [
+      "Practice coding problems daily",
+      "Understand time/space complexity",
+      "Explain your thought process"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f551",
+    "interview_id": "interview_15",
+    "question": "Explain Docker containers and their benefits.",
+    "answer": "Docker containers package applications with their dependencies, ensuring consistency across environments. Benefits include portability, scalability, and resource efficiency.",
+    "category": "Technical",
+    "difficulty": "Medium",
+    "skill": "docker",
+    "company_type": "Startup",
+    "role_level": "Mid-Level",
+    "success_rate": 88,
+    "average_time_minutes": 26,
+    "tags": [
+      "devops",
+      "containerization",
+      "deployment"
+    ],
+    "tips": [
+      "Practice coding problems daily",
+      "Understand time/space complexity",
+      "Explain your thought process"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f552",
+    "interview_id": "interview_16",
+    "question": "Tell me about a time you had to learn a new technology quickly.",
+    "answer": "Use STAR method: Situation, Task, Action, Result. Focus on your learning process and adaptation skills.",
+    "category": "Behavioral",
+    "difficulty": "Medium",
+    "skill": "General",
+    "company_type": "FAANG",
+    "role_level": "Mid-Level",
+    "success_rate": 90,
+    "average_time_minutes": 10,
+    "tags": [
+      "soft-skills",
+      "leadership",
+      "communication"
+    ],
+    "tips": [
+      "Use STAR method",
+      "Prepare specific examples",
+      "Show growth mindset"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f553",
+    "interview_id": "interview_17",
+    "question": "Tell me about a time you had to learn a new technology quickly.",
+    "answer": "Use STAR method: Situation, Task, Action, Result. Focus on your learning process and adaptation skills.",
+    "category": "Behavioral",
+    "difficulty": "Medium",
+    "skill": "General",
+    "company_type": "FAANG",
+    "role_level": "Mid-Level",
+    "success_rate": 75,
+    "average_time_minutes": 12,
+    "tags": [
+      "soft-skills",
+      "leadership",
+      "communication"
+    ],
+    "tips": [
+      "Use STAR method",
+      "Prepare specific examples",
+      "Show growth mindset"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f554",
+    "interview_id": "interview_18",
+    "question": "Tell me about a time you had to learn a new technology quickly.",
+    "answer": "Use STAR method: Situation, Task, Action, Result. Focus on your learning process and adaptation skills.",
+    "category": "Behavioral",
+    "difficulty": "Medium",
+    "skill": "General",
+    "company_type": "FAANG",
+    "role_level": "Junior",
+    "success_rate": 60,
+    "average_time_minutes": 25,
+    "tags": [
+      "soft-skills",
+      "leadership",
+      "communication"
+    ],
+    "tips": [
+      "Use STAR method",
+      "Prepare specific examples",
+      "Show growth mindset"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f555",
+    "interview_id": "interview_19",
+    "question": "How do you handle disagreements with team members?",
+    "answer": "Listen actively, understand different perspectives, find common ground, and focus on project goals rather than personal preferences.",
+    "category": "Behavioral",
+    "difficulty": "Easy",
+    "skill": "General",
+    "company_type": "Startup",
+    "role_level": "Junior",
+    "success_rate": 86,
+    "average_time_minutes": 11,
+    "tags": [
+      "soft-skills",
+      "leadership",
+      "communication"
+    ],
+    "tips": [
+      "Use STAR method",
+      "Prepare specific examples",
+      "Show growth mindset"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f556",
+    "interview_id": "interview_20",
+    "question": "How do you handle disagreements with team members?",
+    "answer": "Listen actively, understand different perspectives, find common ground, and focus on project goals rather than personal preferences.",
+    "category": "Behavioral",
+    "difficulty": "Easy",
+    "skill": "General",
+    "company_type": "Enterprise",
+    "role_level": "Senior",
+    "success_rate": 67,
+    "average_time_minutes": 14,
+    "tags": [
+      "soft-skills",
+      "leadership",
+      "communication"
+    ],
+    "tips": [
+      "Use STAR method",
+      "Prepare specific examples",
+      "Show growth mindset"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f557",
+    "interview_id": "interview_21",
+    "question": "How do you handle disagreements with team members?",
+    "answer": "Listen actively, understand different perspectives, find common ground, and focus on project goals rather than personal preferences.",
+    "category": "Behavioral",
+    "difficulty": "Easy",
+    "skill": "General",
+    "company_type": "FAANG",
+    "role_level": "Mid-Level",
+    "success_rate": 66,
+    "average_time_minutes": 25,
+    "tags": [
+      "soft-skills",
+      "leadership",
+      "communication"
+    ],
+    "tips": [
+      "Use STAR method",
+      "Prepare specific examples",
+      "Show growth mindset"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f558",
+    "interview_id": "interview_22",
+    "question": "Describe a challenging project you worked on.",
+    "answer": "Highlight problem-solving skills, teamwork, technical challenges overcome, and lessons learned.",
+    "category": "Behavioral",
+    "difficulty": "Medium",
+    "skill": "General",
+    "company_type": "FAANG",
+    "role_level": "Senior",
+    "success_rate": 65,
+    "average_time_minutes": 30,
+    "tags": [
+      "soft-skills",
+      "leadership",
+      "communication"
+    ],
+    "tips": [
+      "Use STAR method",
+      "Prepare specific examples",
+      "Show growth mindset"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f559",
+    "interview_id": "interview_23",
+    "question": "Describe a challenging project you worked on.",
+    "answer": "Highlight problem-solving skills, teamwork, technical challenges overcome, and lessons learned.",
+    "category": "Behavioral",
+    "difficulty": "Medium",
+    "skill": "General",
+    "company_type": "Startup",
+    "role_level": "Mid-Level",
+    "success_rate": 80,
+    "average_time_minutes": 12,
+    "tags": [
+      "soft-skills",
+      "leadership",
+      "communication"
+    ],
+    "tips": [
+      "Use STAR method",
+      "Prepare specific examples",
+      "Show growth mindset"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f55a",
+    "interview_id": "interview_24",
+    "question": "Describe a challenging project you worked on.",
+    "answer": "Highlight problem-solving skills, teamwork, technical challenges overcome, and lessons learned.",
+    "category": "Behavioral",
+    "difficulty": "Medium",
+    "skill": "General",
+    "company_type": "FAANG",
+    "role_level": "Mid-Level",
+    "success_rate": 93,
+    "average_time_minutes": 11,
+    "tags": [
+      "soft-skills",
+      "leadership",
+      "communication"
+    ],
+    "tips": [
+      "Use STAR method",
+      "Prepare specific examples",
+      "Show growth mindset"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f55b",
+    "interview_id": "interview_25",
+    "question": "Design a URL shortener like bit.ly",
+    "answer": "Consider components: URL encoding, database design, caching, rate limiting, analytics, and scalability requirements.",
+    "category": "System Design",
+    "difficulty": "Hard",
+    "skill": "General",
+    "company_type": "Enterprise",
+    "role_level": "Mid-Level",
+    "success_rate": 84,
+    "average_time_minutes": 25,
+    "tags": [
+      "architecture",
+      "scalability",
+      "distributed-systems"
+    ],
+    "tips": [
+      "Think about scalability",
+      "Consider trade-offs",
+      "Ask clarifying questions"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f55c",
+    "interview_id": "interview_26",
+    "question": "Design a URL shortener like bit.ly",
+    "answer": "Consider components: URL encoding, database design, caching, rate limiting, analytics, and scalability requirements.",
+    "category": "System Design",
+    "difficulty": "Hard",
+    "skill": "General",
+    "company_type": "Enterprise",
+    "role_level": "Junior",
+    "success_rate": 70,
+    "average_time_minutes": 13,
+    "tags": [
+      "architecture",
+      "scalability",
+      "distributed-systems"
+    ],
+    "tips": [
+      "Think about scalability",
+      "Consider trade-offs",
+      "Ask clarifying questions"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f55d",
+    "interview_id": "interview_27",
+    "question": "Design a URL shortener like bit.ly",
+    "answer": "Consider components: URL encoding, database design, caching, rate limiting, analytics, and scalability requirements.",
+    "category": "System Design",
+    "difficulty": "Hard",
+    "skill": "General",
+    "company_type": "Enterprise",
+    "role_level": "Mid-Level",
+    "success_rate": 83,
+    "average_time_minutes": 32,
+    "tags": [
+      "architecture",
+      "scalability",
+      "distributed-systems"
+    ],
+    "tips": [
+      "Think about scalability",
+      "Consider trade-offs",
+      "Ask clarifying questions"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f55e",
+    "interview_id": "interview_28",
+    "question": "How would you design a chat application?",
+    "answer": "Real-time messaging with WebSockets, message queuing, user authentication, message storage, and notification systems.",
+    "category": "System Design",
+    "difficulty": "Hard",
+    "skill": "General",
+    "company_type": "Startup",
+    "role_level": "Junior",
+    "success_rate": 62,
+    "average_time_minutes": 22,
+    "tags": [
+      "architecture",
+      "scalability",
+      "distributed-systems"
+    ],
+    "tips": [
+      "Think about scalability",
+      "Consider trade-offs",
+      "Ask clarifying questions"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f55f",
+    "interview_id": "interview_29",
+    "question": "How would you design a chat application?",
+    "answer": "Real-time messaging with WebSockets, message queuing, user authentication, message storage, and notification systems.",
+    "category": "System Design",
+    "difficulty": "Hard",
+    "skill": "General",
+    "company_type": "Startup",
+    "role_level": "Mid-Level",
+    "success_rate": 88,
+    "average_time_minutes": 28,
+    "tags": [
+      "architecture",
+      "scalability",
+      "distributed-systems"
+    ],
+    "tips": [
+      "Think about scalability",
+      "Consider trade-offs",
+      "Ask clarifying questions"
+    ]
+  },
+  {
+    "_id": "68ea825f062ce93e8da9f560",
+    "interview_id": "interview_30",
+    "question": "How would you design a chat application?",
+    "answer": "Real-time messaging with WebSockets, message queuing, user authentication, message storage, and notification systems.",
+    "category": "System Design",
+    "difficulty": "Hard",
+    "skill": "General",
+    "company_type": "Enterprise",
+    "role_level": "Senior",
+    "success_rate": 73,
+    "average_time_minutes": 12,
+    "tags": [
+      "architecture",
+      "scalability",
+      "distributed-systems"
+    ],
+    "tips": [
+      "Think about scalability",
+      "Consider trade-offs",
+      "Ask clarifying questions"
+    ]
+  }
+]

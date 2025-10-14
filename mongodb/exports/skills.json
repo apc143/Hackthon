@@ -1,0 +1,470 @@
+[
+  {
+    "_id": "68ea825f062ce93e8da9ec3a",
+    "skill_id": "javascript",
+    "name": "JavaScript",
+    "category": "Programming Language",
+    "demand_score": 95,
+    "growth_rate": 8.2,
+    "avg_salary_boost": 5000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec3b",
+    "skill_id": "python",
+    "name": "Python",
+    "category": "Programming Language",
+    "demand_score": 92,
+    "growth_rate": 15.7,
+    "avg_salary_boost": 8000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec3c",
+    "skill_id": "java",
+    "name": "Java",
+    "category": "Programming Language",
+    "demand_score": 88,
+    "growth_rate": 4.3,
+    "avg_salary_boost": 6000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec3d",
+    "skill_id": "typescript",
+    "name": "TypeScript",
+    "category": "Programming Language",
+    "demand_score": 75,
+    "growth_rate": 28.6,
+    "avg_salary_boost": 7000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec3e",
+    "skill_id": "csharp",
+    "name": "C#",
+    "category": "Programming Language",
+    "demand_score": 82,
+    "growth_rate": 6.8,
+    "avg_salary_boost": 6500
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec3f",
+    "skill_id": "go",
+    "name": "Go",
+    "category": "Programming Language",
+    "demand_score": 68,
+    "growth_rate": 32.1,
+    "avg_salary_boost": 9000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec40",
+    "skill_id": "rust",
+    "name": "Rust",
+    "category": "Programming Language",
+    "demand_score": 45,
+    "growth_rate": 45.2,
+    "avg_salary_boost": 12000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec41",
+    "skill_id": "kotlin",
+    "name": "Kotlin",
+    "category": "Programming Language",
+    "demand_score": 58,
+    "growth_rate": 22.4,
+    "avg_salary_boost": 7500
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec42",
+    "skill_id": "swift",
+    "name": "Swift",
+    "category": "Programming Language",
+    "demand_score": 52,
+    "growth_rate": 18.9,
+    "avg_salary_boost": 8000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec43",
+    "skill_id": "php",
+    "name": "PHP",
+    "category": "Programming Language",
+    "demand_score": 71,
+    "growth_rate": -2.1,
+    "avg_salary_boost": 3000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec44",
+    "skill_id": "ruby",
+    "name": "Ruby",
+    "category": "Programming Language",
+    "demand_score": 48,
+    "growth_rate": 1.2,
+    "avg_salary_boost": 4000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec45",
+    "skill_id": "scala",
+    "name": "Scala",
+    "category": "Programming Language",
+    "demand_score": 42,
+    "growth_rate": 8.7,
+    "avg_salary_boost": 10000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec46",
+    "skill_id": "cpp",
+    "name": "C++",
+    "category": "Programming Language",
+    "demand_score": 65,
+    "growth_rate": 3.4,
+    "avg_salary_boost": 7000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec47",
+    "skill_id": "r",
+    "name": "R",
+    "category": "Programming Language",
+    "demand_score": 56,
+    "growth_rate": 12.3,
+    "avg_salary_boost": 6000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec48",
+    "skill_id": "react",
+    "name": "React",
+    "category": "Frontend Framework",
+    "demand_score": 88,
+    "growth_rate": 12.3,
+    "avg_salary_boost": 6000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec49",
+    "skill_id": "angular",
+    "name": "Angular",
+    "category": "Frontend Framework",
+    "demand_score": 72,
+    "growth_rate": 5.8,
+    "avg_salary_boost": 5500
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec4a",
+    "skill_id": "vue",
+    "name": "Vue.js",
+    "category": "Frontend Framework",
+    "demand_score": 64,
+    "growth_rate": 15.2,
+    "avg_salary_boost": 5000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec4b",
+    "skill_id": "svelte",
+    "name": "Svelte",
+    "category": "Frontend Framework",
+    "demand_score": 38,
+    "growth_rate": 42.1,
+    "avg_salary_boost": 7000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec4c",
+    "skill_id": "nextjs",
+    "name": "Next.js",
+    "category": "Frontend Framework",
+    "demand_score": 71,
+    "growth_rate": 35.7,
+    "avg_salary_boost": 8000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec4d",
+    "skill_id": "nodejs",
+    "name": "Node.js",
+    "category": "Backend Framework",
+    "demand_score": 85,
+    "growth_rate": 11.8,
+    "avg_salary_boost": 6500
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec4e",
+    "skill_id": "express",
+    "name": "Express.js",
+    "category": "Backend Framework",
+    "demand_score": 78,
+    "growth_rate": 9.4,
+    "avg_salary_boost": 4000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec4f",
+    "skill_id": "django",
+    "name": "Django",
+    "category": "Backend Framework",
+    "demand_score": 68,
+    "growth_rate": 8.9,
+    "avg_salary_boost": 5500
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec50",
+    "skill_id": "flask",
+    "name": "Flask",
+    "category": "Backend Framework",
+    "demand_score": 54,
+    "growth_rate": 6.2,
+    "avg_salary_boost": 4500
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec51",
+    "skill_id": "spring",
+    "name": "Spring Boot",
+    "category": "Backend Framework",
+    "demand_score": 75,
+    "growth_rate": 7.1,
+    "avg_salary_boost": 6000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec52",
+    "skill_id": "fastapi",
+    "name": "FastAPI",
+    "category": "Backend Framework",
+    "demand_score": 52,
+    "growth_rate": 38.4,
+    "avg_salary_boost": 7500
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec53",
+    "skill_id": "dotnet",
+    "name": ".NET Core",
+    "category": "Backend Framework",
+    "demand_score": 69,
+    "growth_rate": 9.8,
+    "avg_salary_boost": 6500
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec54",
+    "skill_id": "aws",
+    "name": "Amazon Web Services",
+    "category": "Cloud Platform",
+    "demand_score": 90,
+    "growth_rate": 22.4,
+    "avg_salary_boost": 12000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec55",
+    "skill_id": "azure",
+    "name": "Microsoft Azure",
+    "category": "Cloud Platform",
+    "demand_score": 83,
+    "growth_rate": 28.7,
+    "avg_salary_boost": 11000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec56",
+    "skill_id": "gcp",
+    "name": "Google Cloud Platform",
+    "category": "Cloud Platform",
+    "demand_score": 76,
+    "growth_rate": 31.2,
+    "avg_salary_boost": 10500
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec57",
+    "skill_id": "digitalocean",
+    "name": "DigitalOcean",
+    "category": "Cloud Platform",
+    "demand_score": 45,
+    "growth_rate": 15.3,
+    "avg_salary_boost": 5000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec58",
+    "skill_id": "docker",
+    "name": "Docker",
+    "category": "DevOps Tool",
+    "demand_score": 82,
+    "growth_rate": 18.9,
+    "avg_salary_boost": 8000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec59",
+    "skill_id": "kubernetes",
+    "name": "Kubernetes",
+    "category": "Container Orchestration",
+    "demand_score": 78,
+    "growth_rate": 35.2,
+    "avg_salary_boost": 12000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec5a",
+    "skill_id": "jenkins",
+    "name": "Jenkins",
+    "category": "CI/CD",
+    "demand_score": 71,
+    "growth_rate": 8.9,
+    "avg_salary_boost": 6000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec5b",
+    "skill_id": "gitlab_ci",
+    "name": "GitLab CI",
+    "category": "CI/CD",
+    "demand_score": 58,
+    "growth_rate": 24.1,
+    "avg_salary_boost": 6500
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec5c",
+    "skill_id": "github_actions",
+    "name": "GitHub Actions",
+    "category": "CI/CD",
+    "demand_score": 62,
+    "growth_rate": 45.8,
+    "avg_salary_boost": 7000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec5d",
+    "skill_id": "terraform",
+    "name": "Terraform",
+    "category": "Infrastructure as Code",
+    "demand_score": 69,
+    "growth_rate": 31.8,
+    "avg_salary_boost": 9000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec5e",
+    "skill_id": "ansible",
+    "name": "Ansible",
+    "category": "Configuration Management",
+    "demand_score": 64,
+    "growth_rate": 19.4,
+    "avg_salary_boost": 7500
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec5f",
+    "skill_id": "sql",
+    "name": "SQL",
+    "category": "Database",
+    "demand_score": 89,
+    "growth_rate": 5.3,
+    "avg_salary_boost": 4000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec60",
+    "skill_id": "mongodb",
+    "name": "MongoDB",
+    "category": "NoSQL Database",
+    "demand_score": 72,
+    "growth_rate": 14.2,
+    "avg_salary_boost": 6000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec61",
+    "skill_id": "postgresql",
+    "name": "PostgreSQL",
+    "category": "Database",
+    "demand_score": 74,
+    "growth_rate": 12.7,
+    "avg_salary_boost": 5500
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec62",
+    "skill_id": "mysql",
+    "name": "MySQL",
+    "category": "Database",
+    "demand_score": 76,
+    "growth_rate": 3.2,
+    "avg_salary_boost": 4000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec63",
+    "skill_id": "redis",
+    "name": "Redis",
+    "category": "Cache/Database",
+    "demand_score": 68,
+    "growth_rate": 16.8,
+    "avg_salary_boost": 6500
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec64",
+    "skill_id": "elasticsearch",
+    "name": "Elasticsearch",
+    "category": "Search Engine",
+    "demand_score": 59,
+    "growth_rate": 18.3,
+    "avg_salary_boost": 7000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec65",
+    "skill_id": "tensorflow",
+    "name": "TensorFlow",
+    "category": "ML Framework",
+    "demand_score": 68,
+    "growth_rate": 42.1,
+    "avg_salary_boost": 15000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec66",
+    "skill_id": "pytorch",
+    "name": "PyTorch",
+    "category": "ML Framework",
+    "demand_score": 65,
+    "growth_rate": 38.7,
+    "avg_salary_boost": 14000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec67",
+    "skill_id": "scikit_learn",
+    "name": "Scikit-learn",
+    "category": "ML Library",
+    "demand_score": 62,
+    "growth_rate": 28.4,
+    "avg_salary_boost": 8000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec68",
+    "skill_id": "pandas",
+    "name": "Pandas",
+    "category": "Data Analysis",
+    "demand_score": 71,
+    "growth_rate": 21.6,
+    "avg_salary_boost": 7000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec69",
+    "skill_id": "numpy",
+    "name": "NumPy",
+    "category": "Data Analysis",
+    "demand_score": 68,
+    "growth_rate": 18.9,
+    "avg_salary_boost": 6000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec6a",
+    "skill_id": "git",
+    "name": "Git",
+    "category": "Version Control",
+    "demand_score": 94,
+    "growth_rate": 3.2,
+    "avg_salary_boost": 2000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec6b",
+    "skill_id": "jira",
+    "name": "Jira",
+    "category": "Project Management",
+    "demand_score": 78,
+    "growth_rate": 8.1,
+    "avg_salary_boost": 3000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec6c",
+    "skill_id": "figma",
+    "name": "Figma",
+    "category": "Design Tool",
+    "demand_score": 72,
+    "growth_rate": 25.4,
+    "avg_salary_boost": 4000
+  },
+  {
+    "_id": "68ea825f062ce93e8da9ec6d",
+    "skill_id": "slack",
+    "name": "Slack",
+    "category": "Communication",
+    "demand_score": 85,
+    "growth_rate": 12.3,
+    "avg_salary_boost": 1000
+  }
+]

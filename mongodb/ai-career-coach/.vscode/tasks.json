@@ -1,0 +1,200 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start AI Career Coach",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"src/app.js"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "new",
+				"showReuseMessage": true,
+				"clear": false
+			},
+			"isBackground": true,
+			"runOptions": {
+				"runOn": "default"
+			},
+			"options": {
+				"cwd": "${workspaceFolder}",
+				"env": {
+					"PORT": "3003",
+					"NODE_ENV": "development"
+				}
+			},
+			"problemMatcher": {
+				"owner": "nodejs",
+				"pattern": {
+					"regexp": "^(.*):(\\d+):(\\d+):\\s+(warning|error):\\s+(.*)$",
+					"file": 1,
+					"line": 2,
+					"column": 3,
+					"severity": 4,
+					"message": 5
+				},
+				"background": {
+					"activeOnStart": true,
+					"beginsPattern": "^.*Starting.*",
+					"endsPattern": "^.*AI Career Coach API running on port.*"
+				}
+			}
+		},
+		{
+			"label": "Start AI Career Coach (Development)",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"dev"
+			],
+			"group": "build",
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "new",
+				"showReuseMessage": true,
+				"clear": false
+			},
+			"isBackground": true,
+			"options": {
+				"cwd": "${workspaceFolder}",
+				"env": {
+					"PORT": "3003",
+					"NODE_ENV": "development"
+				}
+			},
+			"problemMatcher": {
+				"owner": "nodejs",
+				"pattern": {
+					"regexp": "^(.*):(\\d+):(\\d+):\\s+(warning|error):\\s+(.*)$",
+					"file": 1,
+					"line": 2,
+					"column": 3,
+					"severity": 4,
+					"message": 5
+				},
+				"background": {
+					"activeOnStart": true,
+					"beginsPattern": "^.*Starting.*",
+					"endsPattern": "^.*AI Career Coach API running on port.*"
+				}
+			}
+		},
+		{
+			"label": "Stop AI Career Coach",
+			"type": "shell",
+			"command": "Get-Process | Where-Object {$_.ProcessName -eq \"node\"} | Stop-Process -Force",
+			"group": "build",
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "new"
+			},
+			"options": {
+				"cwd": "${workspaceFolder}"
+			}
+		},
+		{
+			"label": "Test Health Check",
+			"type": "shell",
+			"command": "curl",
+			"args": [
+				"http://localhost:3003/health"
+			],
+			"group": "test",
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "new"
+			},
+			"options": {
+				"cwd": "${workspaceFolder}"
+			}
+		},
+		{
+			"label": "Open Application",
+			"type": "shell",
+			"command": "start",
+			"args": [
+				"http://localhost:3003"
+			],
+			"group": "test",
+			"presentation": {
+				"echo": true,
+				"reveal": "never",
+				"focus": false,
+				"panel": "new"
+			},
+			"options": {
+				"cwd": "${workspaceFolder}"
+			}
+		},
+		{
+			"label": "Start AI Career Coach Server",
+			"type": "shell",
+			"command": "node",
+			"args": [
+				"src/app.js"
+			],
+			"isBackground": true,
+			"group": "build"
+		},
+		{
+			"label": "Start with PowerShell Script",
+			"type": "shell",
+			"command": "powershell",
+			"args": [
+				"-ExecutionPolicy",
+				"Bypass",
+				"-File",
+				"start-server.ps1"
+			],
+			"group": "build",
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "new"
+			},
+			"isBackground": true,
+			"options": {
+				"cwd": "${workspaceFolder}"
+			}
+		},
+		{
+			"label": "Quick Start (Recommended)",
+			"type": "shell",
+			"command": "cmd",
+			"args": [
+				"/c",
+				"start-server.bat"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"presentation": {
+				"echo": true,
+				"reveal": "always",
+				"focus": false,
+				"panel": "new"
+			},
+			"isBackground": true,
+			"options": {
+				"cwd": "${workspaceFolder}"
+			}
+		}
+	]
+}
